@@ -76,9 +76,12 @@ items: [
   '总结'
 ]
 ---
+
+---
 layout: eoi-title-1
 title: Web Components
 subtitle: 介绍
+---
 
 ---
 layout: eoi-title-2
@@ -129,6 +132,8 @@ layout: eoi-title-1
 title: Web Components
 subtitle: 运用
 ---
+
+---
 layout: eoi-subtitle
 items: [
   '注册与使用',
@@ -136,6 +141,8 @@ items: [
   '组件生命周期',
   '组件通信',
 ]
+---
+
 ---
 layout: image-right
 image: https://source.unsplash.com/collection/94734566/1920x1080
