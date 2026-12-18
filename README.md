@@ -1,8 +1,8 @@
 # Welcome to [Slidev](https://github.com/slidevjs/slidev)!
 
-To start the slide show:
+Use Node.js 24.11 or newer to start the slide show.
 
-- `npm install`
+- `npm ci`
 - `npm run dev`
 - visit http://localhost:3030
 

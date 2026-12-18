@@ -6,12 +6,20 @@
     "export": "slidev export"
   },
   "dependencies": {
-    "@slidev/cli": "latest",
-    "@slidev/theme-default": "latest",
-    "@slidev/theme-seriph": "latest"
+    "@slidev/cli": "^53.5.1",
+    "@slidev/theme-default": "^0.25.0",
+    "@slidev/theme-seriph": "^0.25.0",
+    "vue": "^3.5.25"
   },
   "name": "slidev-demo",
   "devDependencies": {
-    "playwright-chromium": "^1.32.3"
+    "playwright-chromium": "^1.57.0"
+  },
+  "engines": {
+    "node": "^22.22.0 || >=24.11.0"
+  },
+  "overrides": {
+    "dompurify": "^3.4.19",
+    "image-size": "^2.0.3"
   }
 }
