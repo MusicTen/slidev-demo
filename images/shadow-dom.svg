@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 350" width="820" height="350">
+  <rect x="2" y="2" width="816" height="346" rx="14" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/>
+  <rect x="405" y="22" width="390" height="306" rx="12" fill="#e0f8f5" stroke="#18877f" stroke-width="2" stroke-dasharray="7 6"/>
+  <path fill="none" stroke="#18877f" stroke-width="3" d="M197 136V196H600V230M510 246V230H690V246"/>
+  <g font-family="sans-serif" font-size="22" fill="#334155">
+    <text x="28" y="60">Document tree</text>
+    <text x="430" y="60" fill="#08766e">Shadow tree</text>
+    <g text-anchor="middle">
+      <rect x="85" y="88" width="224" height="48" rx="8" fill="#334155"/>
+      <text x="197" y="120" fill="white">body</text>
+      <rect x="85" y="172" width="224" height="48" rx="8" fill="#334155"/>
+      <text x="197" y="204" fill="white">&lt;my-button&gt;</text>
+      <text x="197" y="259">Shadow host</text>
+      <rect x="488" y="172" width="224" height="48" rx="8" fill="#08766e"/>
+      <text x="600" y="204" fill="white">#shadow-root</text>
+      <rect x="432" y="246" width="156" height="48" rx="8" fill="#08766e"/>
+      <rect x="612" y="246" width="156" height="48" rx="8" fill="#08766e"/>
+      <text x="510" y="278" fill="white">&lt;style&gt;</text>
+      <text x="690" y="278" fill="white">&lt;button&gt;</text>
+    </g>
+  </g>
+</svg>

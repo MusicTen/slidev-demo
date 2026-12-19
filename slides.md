@@ -1,8 +1,9 @@
 ---
 # try also 'default' to start simple
 theme: default
-# # random image from a curated Unsplash collection by Anthony
-# # like them? see https://unsplash.com/collections/94734566/slidev
+fonts:
+  webfonts: []
+favicon: "data:,"
 background: ./images/bg-home.png
 # apply any windi css classes to the current slide
 class: 'text-center'
@@ -48,8 +49,9 @@ title: 引言
 
   </v-clicks>
   <img v-click v-motion
-    :initial="{ x: -80, opacity: 0}"
-    :enter="{ x: 0, opacity: 1, transition: { delay: 2000, duration: 1000 } }"     class="w-screen-sm absolute right-10px top-150px" src="https://cn.vuejs.org/images/components.png" />
+    :initial="{ x: -80, opacity: 0 }"
+    :enter="{ x: 0, opacity: 1, transition: { delay: 2000, duration: 1000 } }"
+    class="absolute right-10 top-52 w-100" src="./images/component-tree.svg" alt="v-page 包含 v-header 和 v-content，v-content 包含 v-aside 和 v-main" />
 </div>
 
 ---
@@ -59,9 +61,9 @@ title: 引言
 
 <div>
   <p class="mb-4">组件是前端的发展方向，现在流行的 React 和 Vue 都是组件框架。</p>
-  <a href="https://react.docschina.org/docs/components-and-props.html">react组件：</a>
+  <a href="https://zh-hans.react.dev/learn/your-first-component">react组件：</a>
   <p class="ml-8 mt-6 mb-8 text-rose-600" v-click>函数组件与 class 组件 => UI = fn(data)</p>
-  <a href="https://v3.cn.vuejs.org/guide/component-basics.html">vue组件：</a>
+  <a href="https://cn.vuejs.org/guide/essentials/component-basics">vue组件：</a>
   <p class="ml-8 mt-6 mb-8 text-rose-600" v-click>vue单文件组件</p>
   <p v-click>谷歌公司由于掌握了 Chrome 浏览器，一直在推动浏览器的原生组件，即 Web Components API。</p>
   <p v-after>相比第三方框架，原生组件简单直接，符合直觉，不用加载任何外部模块，代码量小。</p>
@@ -104,7 +106,7 @@ title: 展示效果
       </head>
       <body>
           <v-page>
-            <v-header>标题<v-header>
+            <v-header>标题</v-header>
             <v-content>
               <v-aside>侧边栏</v-aside>
               <v-main>内容区域</v-main>
@@ -145,7 +147,7 @@ items: [
 
 ---
 layout: image-right
-image: https://source.unsplash.com/collection/94734566/1920x1080
+image: ./images/bg-base.png
 ---
 
 # customElements
@@ -154,14 +156,14 @@ image: https://source.unsplash.com/collection/94734566/1920x1080
 
 ```js
 // 注册
-customElements.define('my-button', MyButton, extends);
+customElements.define('my-button', MyButton);
 ```
 - name 所创建的元素名称，且需符合 DOMString 标准的字符串。注意，custom element 的名称不能是单个单词，且其中必须要有短横线
 - class 用于定义元素行为的类
 - extends 可选参数，一个包含 extends 属性的配置对象，指定了所创建的元素继承自哪个内置元素，可以继承任何内置元素。
 ---
 layout: image-right
-image: https://source.unsplash.com/collection/94734566/1920x1080
+image: ./images/bg-base.png
 ---
 
 # Shadow DOM
@@ -173,7 +175,9 @@ class MyButton extends HTMLElement {
   constructor() {
     super();
     // 第一步：创建组件根节元素：shadom DOM节点
-    const shadow = this.attachShadow({ mode: 'open' });
+    const shadow = this.attachShadow({
+      mode: 'open'
+    });
     // 第二步：向shadom DOM添加内容
     shadow.innerHTML = `
       <style>
@@ -193,10 +197,10 @@ class MyButton extends HTMLElement {
 layout: eoi-content
 title: shadow DOM
 ---
-<img src="https://developer.mozilla.org/en-US/docs/Web/Web_Components/Using_shadow_DOM/shadowdom.svg" />
+<img src="./images/shadow-dom.svg" alt="my-button 是 Shadow host，内部的 Shadow root 包含 style 和 button" />
 ---
 layout: image-right
-image: https://source.unsplash.com/collection/94734566/1920x1080
+image: ./images/bg-base.png
 ---
 
 # template

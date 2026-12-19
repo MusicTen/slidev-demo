@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 250" width="430" height="250">
+  <path fill="none" stroke="#18877f" stroke-width="3" d="M165 52V75M85 98V75H245V98M245 150V173M165 196V173H325V196"/>
+  <g fill="#e0f8f5" stroke="#18877f" stroke-width="2">
+    <rect x="95" y="2" width="140" height="50" rx="8" fill="#08766e"/>
+    <rect x="15" y="100" width="140" height="50" rx="8"/>
+    <rect x="175" y="100" width="140" height="50" rx="8"/>
+    <rect x="95" y="198" width="140" height="50" rx="8"/>
+    <rect x="255" y="198" width="140" height="50" rx="8"/>
+  </g>
+  <g font-family="monospace" font-size="20" text-anchor="middle" fill="#064b45">
+    <text x="165" y="34" fill="white">v-page</text>
+    <text x="85" y="132">v-header</text>
+    <text x="245" y="132">v-content</text>
+    <text x="165" y="230">v-aside</text>
+    <text x="325" y="230">v-main</text>
+  </g>
+</svg>
